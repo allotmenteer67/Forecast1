@@ -1,0 +1,76 @@
+{
+  "name": "Forecast Compare",
+  "version": "0.3.0",
+  "platform": "GitHub Pages",
+  "technology": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "conditions": [
+    {
+      "id": "rain",
+      "name": "Rain",
+      "unit": "mm"
+    },
+    {
+      "id": "cloud",
+      "name": "Cloud",
+      "unit": "%"
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "unit": "mph"
+    },
+    {
+      "id": "temperature",
+      "name": "Temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "id": "sunshine",
+      "name": "Sunshine",
+      "unit": "hrs"
+    },
+    {
+      "id": "uv",
+      "name": "UV",
+      "unit": "index"
+    }
+  ],
+  "days": [
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "rain_probability": false,
+  "forecasters": [
+    {
+      "id": "metoffice",
+      "name": "Met Office",
+      "enabled": true
+    },
+    {
+      "id": "bbc",
+      "name": "BBC",
+      "enabled": true
+    },
+    {
+      "id": "meteo",
+      "name": "Meteoblue",
+      "enabled": true
+    },
+    {
+      "id": "yr",
+      "name": "YR",
+      "enabled": true
+    }
+  ],
+  "rollback_days": 6,
+  "live_data": false
+}
